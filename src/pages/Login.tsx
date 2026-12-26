@@ -108,7 +108,7 @@ export function Login() {
             </form>
           ) : (
             <>
-              <h1 className="text-2xl font-bold tracking-tight">Код из Telegram</h1>
+              <h1 className="text-2xl font-bold tracking-tight">Код от бота</h1>
               <p className="mt-1 mb-5 text-sm text-muted">Бот «ДомКонтроль» прислал код. В демо подойдут любые 4 цифры.</p>
               <CodeInput disabled={loading} onComplete={() => wait(() => navigate('/app'))} />
               <Button loading={loading} variant="ghost" className="mt-4 w-full" onClick={() => setStep('password')}>

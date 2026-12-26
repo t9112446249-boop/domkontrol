@@ -17,7 +17,7 @@ const BENEFITS = [
   },
   {
     icon: Send,
-    title: 'Тревоги в Telegram',
+    title: 'Тревоги через бота',
     text: 'Сообщение о воде, дыме или газе приходит всей семье. Ответить можно кнопкой прямо в чате.',
   },
 ]
@@ -25,7 +25,7 @@ const BENEFITS = [
 const STEPS = [
   ['Датчик замечает', 'Вода на полу, дым, газ, холод или открытое окно.'],
   ['Хаб решает на месте', 'Аварийные правила хранятся в квартире и работают без интернета.'],
-  ['Кран закрывается, вы знаете', 'Автоматика срабатывает сразу, а подробности приходят в кабинет и Telegram.'],
+  ['Кран закрывается, вы знаете', 'Автоматика срабатывает сразу, а подробности приходят в кабинет и в чат с ботом.'],
 ]
 
 const cta = 'inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-accent px-6 font-semibold text-white transition-colors hover:bg-accent-dark'
@@ -57,7 +57,7 @@ export function Landing() {
           <div>
             <h1 className="text-4xl leading-[1.1] font-bold tracking-tight sm:text-5xl">Квартира, которая защищает себя сама</h1>
             <p className="mt-5 max-w-lg text-lg text-muted">
-              Датчики замечают протечку, дым, газ и холод. Автоматика сразу реагирует, а вы видите всё в кабинете и Telegram.
+              Датчики замечают протечку, дым, газ и холод. Автоматика сразу реагирует, а вы видите всё в кабинете и в чате с ботом.
             </p>
             <Link to="/login" className={`${cta} mt-8`}>
               Войти в демо <ArrowRight size={19} aria-hidden />

@@ -58,7 +58,7 @@ function Banners() {
           <CloudOff size={18} className="shrink-0" aria-hidden />
           <span>
             Облако недоступно. Локальная защита активна.
-            {queued > 0 && ` Сообщений ждут отправки в Telegram: ${queued}.`}
+            {queued > 0 && ` Сообщений ждут отправки через бота: ${queued}.`}
           </span>
         </p>
       )}
@@ -134,7 +134,7 @@ export function AppLayout() {
           ))}
           <NavLink to="/app/bot" className={(s) => `${itemClass(s)} xl:hidden`}>
             <Bot size={19} aria-hidden />
-            Telegram-бот
+            Бот
             {unread > 0 && <span className="ml-auto rounded-full bg-alarm px-2 text-xs leading-5 text-white">{unread}</span>}
           </NavLink>
           <div className="mt-auto border-t border-line pt-2">
@@ -162,7 +162,7 @@ export function AppLayout() {
         </div>
 
         <aside
-          aria-label="Telegram-бот"
+          aria-label="Бот"
           className={`sticky top-16 hidden h-[calc(100dvh-4rem)] w-80 shrink-0 border-l border-line bg-white p-4 xl:block ${alarmOpen ? 'z-50' : ''}`}
         >
           <TelegramPhone />

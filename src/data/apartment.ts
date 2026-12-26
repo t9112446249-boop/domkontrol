@@ -65,7 +65,7 @@ export function createRules(): Rule[] {
       id: 'offline',
       trigger: 'offline',
       title: 'Датчик не на связи 2 ч → уведомление',
-      description: 'Сообщение придёт в Telegram и попадёт в журнал.',
+      description: 'Сообщение придёт через бота и попадёт в журнал.',
       enabled: true,
     },
   ]
